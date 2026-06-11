@@ -1,0 +1,25 @@
+==================================================
+          AUTOMATED BUSINESS PERFORMANCE REPORT   
+==================================================
+Report Generated On: 2026-06-11 19:45:43
+
+• Total Revenue Generated: $224,400.00
+• Total Volume Units Sold: 346
+• Average Order Transaction Value: $1,260.67
+
+--- Regional Performance Breakdown ---
+Region  Total_Revenue_USD
+  EAST            40150.0
+ NORTH            58400.0
+ SOUTH            47450.0
+  WEST            78400.0
+
+--- Product Unit Volume Ranking ---
+   Product_Name  Units_Sold
+         Laptop        70.0
+     Smartphone        64.0
+Unknown Product        61.0
+         Tablet        54.0
+        Monitor        49.0
+     Headphones        48.0
+==================================================

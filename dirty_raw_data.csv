@@ -1,0 +1,216 @@
+TransactionID,Product_Name,Units_Sold,Unit_Price_USD,Region
+100,Smartphone,5.0,300.0,west
+101,,2.0,1200.0,West
+102,Monitor ,5.0,150.0,West
+103, Laptop ,2.0,1200.0,south
+104,Smartphone,1.0,800.0,North
+105,Tablet,1.0,400.0,West
+106,Monitor ,1.0,800.0,west
+107,Smartphone,1.0,1200.0,NORTH
+108,,3.0,400.0,NORTH
+109, Laptop ,1.0,300.0,North
+110,,2.0,400.0,East
+111,Smartphone,1.0,150.0,west
+112,  Headphones,1.0,800.0,west
+113, Laptop ,4.0,800.0,south
+114,Smartphone,4.0,300.0,West
+115, Laptop ,1.0,150.0,North
+116,  Headphones,1.0,300.0,North
+117, Laptop ,3.0,150.0,NORTH
+118,Monitor ,1.0,150.0,West
+119,Tablet,2.0,300.0,south
+120, Laptop ,1.0,150.0,North
+121,Monitor ,2.0,150.0,East
+122,Tablet,3.0,800.0,West
+123, Laptop ,4.0,0.0,North
+124,Tablet,1.0,1200.0,west
+125,  Headphones,,1200.0,south
+126,Smartphone,1.0,1200.0,North
+127, Laptop ,4.0,800.0,south
+128,Monitor ,1.0,1200.0,West
+129,Smartphone,1.0,1200.0,West
+130,Tablet,2.0,400.0,NORTH
+131,,5.0,300.0,West
+132,,2.0,1200.0,south
+133,,2.0,1200.0,East
+134,Tablet,1.0,1200.0,west
+135,Smartphone,1.0,800.0,south
+136,,1.0,1200.0,west
+137,Monitor ,1.0,150.0,West
+138,Smartphone,5.0,800.0,west
+139,Monitor ,1.0,800.0,North
+140,Smartphone,2.0,1200.0,North
+141,Smartphone,2.0,1200.0,NORTH
+142,Monitor ,1.0,400.0,west
+143,Tablet,2.0,400.0,west
+144,  Headphones,2.0,800.0,south
+145,,4.0,300.0,south
+146,,,150.0,West
+147, Laptop ,1.0,150.0,west
+148,Tablet,1.0,800.0,south
+149,Monitor ,1.0,150.0,south
+150,  Headphones,1.0,150.0,west
+151, Laptop ,4.0,1200.0,East
+152,Smartphone,3.0,1200.0,NORTH
+153,  Headphones,2.0,150.0,west
+154, Laptop ,1.0,800.0,south
+155, Laptop ,2.0,0.0,West
+156,Tablet,2.0,150.0,west
+157,Smartphone,1.0,150.0,NORTH
+158,Tablet,3.0,,North
+159,Monitor ,3.0,300.0,North
+160,Smartphone,1.0,150.0,NORTH
+161,Monitor ,1.0,800.0,West
+162,  Headphones,4.0,800.0,NORTH
+163, Laptop ,3.0,800.0,south
+164, Laptop ,1.0,800.0,East
+165,Monitor ,3.0,0.0,North
+166,,2.0,800.0,south
+167,Monitor ,5.0,150.0,West
+168, Laptop ,2.0,800.0,West
+169, Laptop ,1.0,400.0,East
+170,  Headphones,4.0,1200.0,NORTH
+171,Monitor ,3.0,800.0,East
+172,  Headphones,2.0,400.0,North
+173, Laptop ,1.0,150.0,East
+174,,1.0,1200.0,NORTH
+175, Laptop ,5.0,400.0,west
+176,,1.0,300.0,East
+177,,2.0,150.0,west
+178,  Headphones,2.0,800.0,North
+179,Tablet,1.0,800.0,south
+180, Laptop ,2.0,150.0,West
+181,Monitor ,1.0,1200.0,west
+182,Monitor ,1.0,150.0,East
+183, Laptop ,2.0,1200.0,south
+184,Smartphone,4.0,1200.0,West
+185,Smartphone,1.0,800.0,NORTH
+186,Monitor ,1.0,400.0,west
+187, Laptop ,1.0,1200.0,West
+188,  Headphones,3.0,800.0,west
+189,,1.0,800.0,west
+190,Smartphone,1.0,800.0,west
+191,Tablet,1.0,1200.0,south
+192,Smartphone,1.0,150.0,North
+193,  Headphones,2.0,,West
+194,,1.0,800.0,NORTH
+195, Laptop ,1.0,150.0,West
+196,Smartphone,1.0,800.0,East
+197,Smartphone,4.0,1200.0,North
+198,,2.0,,East
+199, Laptop ,2.0,1200.0,West
+200,  Headphones,2.0,800.0,West
+201,Tablet,2.0,400.0,south
+202,,2.0,800.0,West
+203, Laptop ,1.0,800.0,west
+204,Monitor ,-10.0,300.0,west
+205,  Headphones,1.0,150.0,East
+206, Laptop ,1.0,,North
+207,Tablet,2.0,400.0,south
+208,Tablet,1.0,800.0,south
+209,Smartphone,1.0,1200.0,East
+210,  Headphones,1.0,400.0,East
+211,,1.0,400.0,NORTH
+212,Smartphone,1.0,400.0,West
+213, Laptop ,2.0,300.0,North
+214,  Headphones,2.0,1200.0,East
+215,Smartphone,3.0,0.0,NORTH
+216, Laptop ,4.0,400.0,West
+217,Smartphone,1.0,150.0,west
+218,Smartphone,2.0,150.0,south
+219, Laptop ,,800.0,West
+220,Smartphone,1.0,400.0,East
+221,  Headphones,5.0,800.0,west
+222,Monitor ,1.0,800.0,south
+223,  Headphones,1.0,1200.0,west
+224,Smartphone,2.0,400.0,south
+225,Smartphone,1.0,1200.0,East
+226,Monitor ,1.0,1200.0,west
+227, Laptop ,1.0,300.0,East
+228, Laptop ,1.0,150.0,NORTH
+229,,2.0,1200.0,West
+230,Smartphone,1.0,,North
+231, Laptop ,1.0,800.0,west
+232,Monitor ,4.0,300.0,East
+233,Monitor ,4.0,800.0,south
+234, Laptop ,1.0,800.0,West
+235,  Headphones,4.0,800.0,NORTH
+236,Tablet,4.0,800.0,East
+237,Tablet,3.0,800.0,East
+238,Tablet,1.0,1200.0,NORTH
+239,  Headphones,1.0,1200.0,East
+240,,1.0,150.0,west
+241,  Headphones,2.0,800.0,North
+242,Tablet,2.0,300.0,East
+243, Laptop ,3.0,800.0,south
+244,,3.0,1200.0,East
+245,,1.0,1200.0,NORTH
+246,,2.0,400.0,West
+247,Tablet,4.0,1200.0,south
+248,Smartphone,1.0,1200.0,west
+249,Tablet,1.0,1200.0,west
+250,,3.0,400.0,North
+251,Tablet,1.0,1200.0,North
+252,,2.0,400.0,NORTH
+253,Smartphone,2.0,0.0,North
+254,Tablet,4.0,800.0,West
+255, Laptop ,1.0,150.0,West
+256, Laptop ,2.0,300.0,south
+257,,2.0,150.0,East
+258,Smartphone,1.0,150.0,NORTH
+259, Laptop ,1.0,800.0,west
+260,,2.0,1200.0,south
+261,Tablet,2.0,400.0,NORTH
+262,Tablet,3.0,300.0,west
+263,  Headphones,1.0,0.0,NORTH
+264, Laptop ,2.0,400.0,East
+265,,1.0,300.0,East
+266, Laptop ,1.0,1200.0,West
+267,Monitor ,1.0,1200.0,East
+268,,3.0,1200.0,West
+269,Tablet,2.0,,west
+270,Smartphone,1.0,400.0,south
+271,Smartphone,2.0,0.0,NORTH
+272,Smartphone,1.0,400.0,west
+273,,,400.0,East
+274,,3.0,800.0,East
+275,Smartphone,5.0,150.0,west
+276,Smartphone,3.0,,West
+277,Monitor ,2.0,150.0,West
+278,Monitor ,1.0,400.0,West
+279,Tablet,1.0,400.0,NORTH
+280,Smartphone,2.0,150.0,south
+281, Laptop ,3.0,300.0,south
+282,Tablet,2.0,800.0,south
+283,Smartphone,1.0,800.0,West
+284,Monitor ,2.0,150.0,West
+285,Monitor ,2.0,300.0,south
+286,Monitor ,1.0,400.0,south
+287, Laptop ,3.0,1200.0,East
+288,Monitor ,2.0,,west
+289,  Headphones,-10.0,150.0,East
+290,Smartphone,1.0,400.0,West
+291,  Headphones,3.0,300.0,NORTH
+292,Smartphone,2.0,0.0,East
+293,  Headphones,2.0,1200.0,NORTH
+294,Smartphone,1.0,1200.0,North
+295,Tablet,2.0,150.0,West
+296,  Headphones,2.0,150.0,NORTH
+297,,4.0,800.0,NORTH
+298,Tablet,2.0,1200.0,North
+299,Monitor ,1.0,800.0,west
+100,Smartphone,5.0,300.0,west
+101,,2.0,1200.0,West
+102,Monitor ,5.0,150.0,West
+103, Laptop ,2.0,1200.0,south
+104,Smartphone,1.0,800.0,North
+105,Tablet,1.0,400.0,West
+106,Monitor ,1.0,800.0,west
+107,Smartphone,1.0,1200.0,NORTH
+108,,3.0,400.0,NORTH
+109, Laptop ,1.0,300.0,North
+110,,2.0,400.0,East
+111,Smartphone,1.0,150.0,west
+112,  Headphones,1.0,800.0,west
+113, Laptop ,4.0,800.0,south
+114,Smartphone,4.0,300.0,West
